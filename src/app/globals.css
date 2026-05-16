@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(57,255,20,0.04), transparent 35%),
+    #070707;
+
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+.glow {
+  box-shadow: 0 0 12px rgba(57,255,20,0.08);
+}
+
+img {
+  user-select: none;
+  max-width: 100%;
+  display: block;
+}
